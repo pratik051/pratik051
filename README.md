@@ -28,11 +28,11 @@ I'm a Computer Science student from Nepal, passionate about building web applica
 
 ---
 
-### 📊 GitHub Statistics
+### 📊 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pratik051&show_icons=true&theme=midnight-purple&hide_border=true)
+Explore my repositories, projects, and contributions:
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pratik051&layout=compact&theme=midnight-purple&hide_border=true)
+[![GitHub](https://img.shields.io/badge/View_My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/pratik051)
 
 ### 🤝 Connect With Me
 
