@@ -36,8 +36,8 @@ Explore my repositories, projects, and contributions:
 
 ### 🤝 Connect With Me
 
-![GitHub](https://img.shields.io/badge/GitHub-pratik051-181717?style=for-the-badge&logo=github)
+[![GitHub](https://img.shields.io/badge/GitHub-pratik051-181717?style=for-the-badge&logo=github)](https://github.com/pratik051)
 
-![Email](https://img.shields.io/badge/Email-Contact%20Me-purple?style=for-the-badge&logo=gmail)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-purple?style=for-the-badge&logo=gmail)](mailto:pratikshah2056@gmail.com)
 
-![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin)]([mailto:pratikshah2056@gmail.com](https://www.linkedin.com/in/kailash-prasad-shah-2b9a13407/))
