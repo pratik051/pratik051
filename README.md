@@ -14,7 +14,7 @@ I'm a Computer Science student from Nepal, passionate about building web applica
 
 ### 💻 Technologies & Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,java,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,ts,java,git,github,vscode)" /> \</p>
+![Tech Stack](https://skillicons.dev/icons?i=html,css,js,ts,java,git,github,vscode)
 
 ### 🚀 Featured Projects
 
@@ -30,9 +30,9 @@ I'm a Computer Science student from Nepal, passionate about building web applica
 
 ### 📊 GitHub Statistics
 
-\<p>   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=pratik051&show_icons=true&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api?username=pratik051\&show_icons=true\&theme=midnight-purple\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pratik051&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pratik051\&layout=compact\&theme=midnight-purple\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pratik051&show_icons=true&theme=midnight-purple&hide_border=true)
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pratik051&layout=compact&theme=midnight-purple&hide_border=true)
 
 ### 🤝 Connect With Me
 
