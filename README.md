@@ -36,7 +36,6 @@ I'm a Computer Science student from Nepal, passionate about building web applica
 
 ### 🤝 Connect With Me
 
-\
+[![GitHub](https://img.shields.io/badge/GitHub-pratik051-181717?style=for-the-badge&logo=github)](https://github.com/pratik051)
 
-
-*Always learning. Always building. Always improving.*
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-purple?style=for-the-badge&logo=gmail)](mailto:pratikshah2056@gmail.com)
